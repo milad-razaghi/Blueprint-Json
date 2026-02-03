@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\xr medics 5.6\\plugins\\blueprintjson\\source\\blueprintjson\\private\\blueprintjsonlibrary.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\xr medics 5.6\\intermediate\\build\\win64\\x64\\xr_medicseditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\xr medics 5.6\\plugins\\blueprintjson\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\blueprintjson\\definitions.blueprintjson.h",
+            "d:\\xr medics 5.6\\plugins\\blueprintjson\\source\\blueprintjson\\classes\\blueprintjsonlibrary.h",
+            "d:\\xr medics 5.6\\plugins\\blueprintjson\\intermediate\\build\\win64\\unrealeditor\\inc\\blueprintjson\\uht\\blueprintjsonlibrary.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

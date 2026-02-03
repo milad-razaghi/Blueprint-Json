@@ -1,0 +1,12 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.BlueprintJson.cpp.obj": [
+			"BlueprintJson.init.gen.cpp.obj",
+			"BlueprintJsonLibrary.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"BlueprintJsonLibrary.cpp.obj",
+			"BlueprintJsonModule.cpp.obj"
+		]
+	}
+}

@@ -1,0 +1,14 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-BlueprintJson.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/XRMedics/Documents/Unreal Projects/Rebuild/Intermediate/Build/Win64/x64/RebuildEditor/Development/UnrealEd/SharedPCH.UnrealEd.Project.ValApi.ValExpApi.Cpp20.InclOrderUnreal5_3.h.obj"
+"C:/Users/XRMedics/Documents/Unreal Projects/Rebuild/Plugins/BlueprintJson/Intermediate/Build/Win64/x64/UnrealEditor/Development/BlueprintJson/Module.BlueprintJson.cpp.obj"
+"C:/Users/XRMedics/Documents/Unreal Projects/Rebuild/Plugins/BlueprintJson/Intermediate/Build/Win64/x64/UnrealEditor/Development/BlueprintJson/BlueprintJsonLibrary.cpp.obj"
+"C:/Users/XRMedics/Documents/Unreal Projects/Rebuild/Plugins/BlueprintJson/Intermediate/Build/Win64/x64/UnrealEditor/Development/BlueprintJson/BlueprintJsonModule.cpp.obj"
+"C:/Users/XRMedics/Documents/Unreal Projects/Rebuild/Plugins/BlueprintJson/Intermediate/Build/Win64/x64/UnrealEditor/Development/BlueprintJson/Default.rc2.res"
+/OUT:"C:/Users/XRMedics/Documents/Unreal Projects/Rebuild/Plugins/BlueprintJson/Intermediate/Build/Win64/x64/UnrealEditor/Development/BlueprintJson/UnrealEditor-BlueprintJson.lib"

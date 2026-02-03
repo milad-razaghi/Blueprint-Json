@@ -9,7 +9,7 @@ Blueprint-friendly JSON utilities plugin for Unreal Engine.
 
 ## Features
 - Create JSON objects in Blueprints
-- Add / read string, number, bool, and array fields
+- Add / read string, bool
 - Parse and serialize JSON easily
 - Built on top of Unreal Engine’s `Json` and `JsonUtilities` modules
 

@@ -22,8 +22,7 @@ Blueprint-friendly JSON utilities plugin for Unreal Engine.
 > ⚠️ This plugin requires a **C++ Unreal project** (or at least one C++ class)
 
 ## Notes
-- `Json` and `JsonUtilities` are native Unreal Engine modules
-- This plugin was rebuilt and verified for Unreal Engine 5.6+
+- This plugin was rebuilt and verified for Unreal Engine 5.6.1
 
 ## Credits
 - **Original plugin author:** Maksim Shestakov  
